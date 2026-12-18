@@ -6,6 +6,12 @@ You take each test by marking your selected answer(s) in the questions Markdown 
 
 ## How to Take a Test
 
+### Interactive browser version
+
+Open [`src/copilot_test_1_practice.html`](src/copilot_test_1_practice.html) in a browser to take Test 1 as an interactive quiz. It includes a 100-minute timer, question navigation, multi-select answers, saved progress, and a score with answer review after submission.
+
+### Markdown version
+
 1. Open one of the question files:
     - `copilot_test_1_questions.md`
     - `copilot_test_2_questions.md`
@@ -57,4 +63,3 @@ The report shows **PASS** if you have **36 or more correct answers** (≥ **72%*
 - Answer keys: `docs/copilot_test_X_answers.md`
 - Explanations: `docs/copilot_test_X_explanations.md`
 - Generated report: `copilot_test_X_report.md` (repo root)
-
